@@ -26,4 +26,4 @@ Statistical analysis: data cleaning and validation, analysis plan, statistical m
 **Software:** R (dplyr, tidyr, stringr, readxl, ggplot2, officer, flextable, writexl).
 
 ## Author
-Maryam Alburai, MSc Mathematics & Statistics ([github.com/mrymyosef](https://github.com/mrymyosef))
+Maryam Alburai, MSc Mathematics ([github.com/mrymyosef](https://github.com/mrymyosef))
